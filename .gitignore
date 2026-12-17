@@ -1,0 +1,7 @@
+# brouillons et fichiers de travail, inutiles au site
+scrollcraft/
+*.zip
+.vercel/
+.env*
+.claude/
+node_modules/
